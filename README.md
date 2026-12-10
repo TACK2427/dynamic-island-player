@@ -4,7 +4,8 @@ An experimental Dynamic Island music player.
 
 ---
 
-<!-- demo video -->
+https://github.com/user-attachments/assets/580395e7-0a89-44ac-a6a6-0c77be8a50d5
+
 
 ## ⚙️ Installation
 
