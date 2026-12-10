@@ -41,3 +41,6 @@ example
 # generated native folders
 /ios
 /android
+
+# local-only scripts
+scripts/cache-apple-playlist.ts
