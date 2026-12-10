@@ -8,7 +8,8 @@
     "scheme": "dynamicislandplayer",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "icon": "./assets/expo.icon",
+      "bundleIdentifier": "com.rit3zh.dynamic-island-player"
     },
     "android": {
       "adaptiveIcon": {
@@ -31,6 +32,13 @@
           "backgroundColor": "#208AEF",
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
+        }
+      ],
+      "react-native-video",
+      [
+        "expo-status-bar",
+        {
+          "hidden": true
         }
       ]
     ],
