@@ -1,18 +1,21 @@
-import { DarkTheme, DefaultTheme, ThemeProvider } from 'expo-router';
-import * as SplashScreen from 'expo-splash-screen';
-import { useColorScheme } from 'react-native';
+import { Stack } from "expo-router";
+import type { FC } from "react";
+import { StyleSheet } from "react-native";
+import { GestureHandlerRootView } from "react-native-gesture-handler";
+import { SafeAreaProvider } from "react-native-safe-area-context";
+import { PortalProvider } from "react-native-teleport";
 
-import { AnimatedSplashOverlay } from '@/components/animated-icon';
-import AppTabs from '@/components/app-tabs';
+import { DynamicIslandHost } from "@/components/dynamic-island";
 
-SplashScreen.preventAutoHideAsync();
+const RootLayout: FC = () => (
+  <GestureHandlerRootView style={StyleSheet.absoluteFill}>
+    <SafeAreaProvider>
+      <PortalProvider>
+        <Stack screenOptions={{ headerShown: false }} />
+        <DynamicIslandHost />
+      </PortalProvider>
+    </SafeAreaProvider>
+  </GestureHandlerRootView>
+);
 
-export default function TabLayout() {
-  const colorScheme = useColorScheme();
-  return (
-    <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <AnimatedSplashOverlay />
-      <AppTabs />
-    </ThemeProvider>
-  );
-}
+export default RootLayout;
