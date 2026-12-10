@@ -1,56 +1,93 @@
-# Welcome to your Expo app 👋
+# dynamic-island-player
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+An experimental Dynamic Island music player.
 
-## Get started
+---
 
-1. Install dependencies
+<!-- demo video -->
 
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## ⚙️ Installation
 
 ```bash
-npm run reset-project
+git clone https://github.com/rit3zh/dynamic-island-player
+cd dynamic-island-player
+bun install
+bunx expo run:ios
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+The app uses local native modules ([`modules/`](modules)), so it needs a development build and won't run in Expo Go. It is iOS only and looks best on a device with a Dynamic Island. On other platforms the native views fall back to plain React Native views.
 
-### Other setup steps
+---
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+## 🚀 Usage
 
-## Learn more
+Put `DynamicIslandHost` once in the root layout, then give `DynamicIsland` a player from `usePlayer`:
 
-To learn more about developing your project with Expo, look at the following resources:
+```tsx
+import { DynamicIsland } from "@/components/dynamic-island";
+import { PLAYLIST_TRACKS } from "@/constants/playlist.const";
+import { usePlayer } from "@/hooks/use-player";
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+export default function Screen() {
+  const player = usePlayer(PLAYLIST_TRACKS);
 
-## Join the community
+  return <DynamicIsland player={player} />;
+}
+```
 
-Join our community of developers creating universal apps.
+```tsx
+<GestureHandlerRootView style={StyleSheet.absoluteFill}>
+  <SafeAreaProvider>
+    <PortalProvider>
+      <Stack screenOptions={{ headerShown: false }} />
+      <DynamicIslandHost />
+    </PortalProvider>
+  </SafeAreaProvider>
+</GestureHandlerRootView>
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Tap the compact island to open the panel. Tap the panel or drag it down to turn it into the full player, and swipe up to put it back in the island.
+
+`usePlayer` returns:
+
+| Field         | Type                        |
+| ------------- | --------------------------- |
+| `track`       | `TTrack`                    |
+| `upNext`      | `TTrack`                    |
+| `isPlaying`   | `boolean`                   |
+| `elapsed`     | `number`                    |
+| `togglePlay`  | `() => void`                |
+| `skipBack`    | `() => void`                |
+| `skipForward` | `() => void`                |
+| `seek`        | `(seconds: number) => void` |
+
+---
+
+## 🧩 Customizing
+
+| What                                  | Where                                                                                                                          |
+| ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Tracks (title, artwork, video)        | [`src/data/apple-playlist.json`](src/data/apple-playlist.json)                                                                 |
+| Island sizes and panel layout         | [`src/constants/island.const.ts`](src/constants/island.const.ts)                                                               |
+| Springs, blur and swipe to dismiss    | [`src/constants/components/dynamic-island.const.ts`](src/constants/components/dynamic-island.const.ts)                         |
+| Full player layout and hero artwork   | [`src/constants/player.const.ts`](src/constants/player.const.ts)                                                               |
+| Backdrop blur, saturation and reveal  | [`src/constants/components/player-backdrop.const.ts`](src/constants/components/player-backdrop.const.ts)                       |
+| Seek bar, volume bar and waveform     | [`src/constants/components`](src/constants/components)                                                                         |
+| Colours                               | [`src/constants/palette.const.ts`](src/constants/palette.const.ts)                                                             |
+| Shaders                               | [`modules/artwork-backdrop/ios/Shaders`](modules/artwork-backdrop/ios/Shaders)                                                 |
+
+The native modules:
+
+| Module                                                 | What it does                                                         |
+| ------------------------------------------------------ | -------------------------------------------------------------------- |
+| [`artwork-backdrop`](modules/artwork-backdrop)         | Metal backdrop for artwork and video, and pulls a palette from it    |
+| [`island-window`](modules/island-window)               | Overlay window so the island sits above everything                   |
+| [`media-controls`](modules/media-controls)             | AirPlay button, system volume, animated glyphs and numeric text      |
+| [`fade-mask`](modules/fade-mask)                       | Gradient fade mask                                                   |
+| [`screen-corners`](modules/screen-corners)             | Reads the display corner radius so the player matches the screen     |
+
+---
+
+## 🧱 Stack
+
+[Expo SDK 58](https://expo.dev/changelog) · [React Native 0.88](https://reactnative.dev/) · [Expo Router](https://docs.expo.dev/router/introduction/) · [Expo Modules](https://docs.expo.dev/modules/overview/) · [Metal](https://developer.apple.com/metal/) · [Reanimated](https://docs.swmansion.com/react-native-reanimated/) · [Gesture Handler](https://docs.swmansion.com/react-native-gesture-handler/)
