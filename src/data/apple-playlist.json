@@ -1,0 +1,361 @@
+{
+  "fetchedAt": "2026-12-10T10:22:38.022Z",
+  "tracks": [
+    {
+      "id": "1871502698",
+      "title": "My Regards",
+      "artist": "Maisie Peters",
+      "album": "Florescence",
+      "duration": 192,
+      "artwork": {
+        "template": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/84/c9/3084c970-113a-d134-94e6-9e7af00624b7/5026854103372.jpg/{w}x{h}bb.jpg",
+        "width": 3000,
+        "height": 3000,
+        "colors": {
+          "background": "#dfba9e",
+          "primaryText": "#0b0c0b",
+          "secondaryText": "#3a261c",
+          "tertiaryText": "#352e28",
+          "quaternaryText": "#5b4336",
+          "isDark": false
+        }
+      },
+      "video": "https://mvod.itunes.apple.com/itunes-assets/HLSVideo211/v4/5d/7e/64/5d7e64df-b140-68a0-eeb1-a97af3956504/P1384661099_Anull_video_gr680_sdr_1078x1438-.mp4",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/d4/58/50d458a5-40e3-6b49-48ef-45cfcb929079/mzaf_9473044996008499247.plus.aac.ep.m4a"
+    },
+    {
+      "id": "1751728802",
+      "title": "feelslikeimfallinginlove",
+      "artist": "Coldplay",
+      "album": "Moon Music",
+      "duration": 236,
+      "artwork": {
+        "template": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/3c/0f/af3c0fe2-1c4f-8499-67a8-14a8e41fdbf8/5021732410535.jpg/{w}x{h}bb.jpg",
+        "width": 4000,
+        "height": 4000,
+        "colors": {
+          "background": "#004069",
+          "primaryText": "#7ae5a2",
+          "secondaryText": "#9cdd99",
+          "tertiaryText": "#62c496",
+          "quaternaryText": "#7dbe8f",
+          "isDark": true
+        }
+      },
+      "video": "https://mvod.itunes.apple.com/itunes-assets/HLSVideo211/v4/c8/83/10/c88310f2-fb19-2132-8d10-d126d443ad66/P917087879_Anull_video_gr580_sdr_1078x1438-.mp4",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/b6/b4/24b6b452-f1d3-1641-96d7-a6cf75de81c1/mzaf_11238317723046396527.plus.aac.ep.m4a"
+    },
+    {
+      "id": "1833328840",
+      "title": "The Fate of Ophelia",
+      "artist": "Taylor Swift",
+      "album": "The Life of a Showgirl",
+      "duration": 226,
+      "artwork": {
+        "template": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/46/e0/2d46e0bc-8ab9-85dd-4b56-ee6951351034/25UM1IM19577.rgb.jpg/{w}x{h}bb.jpg",
+        "width": 3000,
+        "height": 3000,
+        "colors": {
+          "background": "#4c592e",
+          "primaryText": "#c7ebd0",
+          "secondaryText": "#acdcc4",
+          "tertiaryText": "#aeceb0",
+          "quaternaryText": "#98c2a6",
+          "isDark": true
+        }
+      },
+      "video": "https://mvod.itunes.apple.com/itunes-assets/HLSVideo221/v4/ab/5d/bc/ab5dbce2-1415-c569-55ae-13e13745baae/P1191193501_Anull_video_gr580_sdr_1078x1438-.mp4",
+      "audioTraits": [
+        "atmos",
+        "lossless",
+        "lossy-stereo",
+        "spatial"
+      ],
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/bd/be/d0bdbe9b-5c7c-7335-bc61-54418cd3824c/mzaf_6827149424654259056.plus.aac.ep.m4a"
+    },
+    {
+      "id": "1725913689",
+      "title": "we can't be friends (wait for your love)",
+      "artist": "Ariana Grande",
+      "album": "eternal sunshine",
+      "duration": 229,
+      "artwork": {
+        "template": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2e/88/88/2e8888ad-a0cf-eece-70a7-1ff81377a3ab/24UMGIM00198.rgb.jpg/{w}x{h}bb.jpg",
+        "width": 3000,
+        "height": 3000,
+        "colors": {
+          "background": "#20170e",
+          "primaryText": "#e6c08e",
+          "secondaryText": "#daad77",
+          "tertiaryText": "#be9e74",
+          "quaternaryText": "#b48f62",
+          "isDark": true
+        }
+      },
+      "video": "https://mvod.itunes.apple.com/itunes-assets/HLSVideo112/v4/b5/bd/9f/b5bd9fc2-5879-4dac-7d3e-531a547b2a64/P835761220_Anull_video_gr580_sdr_1078x1438-.mp4",
+      "audioTraits": [
+        "atmos",
+        "lossless",
+        "lossy-stereo",
+        "spatial"
+      ],
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/f1/45/63f1452d-5087-18b1-4426-52cd1f10bc06/mzaf_1462431971774662305.plus.aac.ep.m4a"
+    },
+    {
+      "id": "1750307079",
+      "title": "Taste",
+      "artist": "Sabrina Carpenter",
+      "album": "Short n' Sweet",
+      "duration": 157,
+      "artwork": {
+        "template": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f6/15/d0/f615d0ab-e0c4-575d-907e-1cc084642357/24UMGIM61704.rgb.jpg/{w}x{h}bb.jpg",
+        "width": 3600,
+        "height": 3600,
+        "colors": {
+          "background": "#1b3f90",
+          "primaryText": "#f9c691",
+          "secondaryText": "#e3b994",
+          "tertiaryText": "#ccab90",
+          "quaternaryText": "#bba193",
+          "isDark": true
+        }
+      },
+      "video": "https://mvod.itunes.apple.com/itunes-assets/HLSVideo211/v4/d2/0c/9e/d20c9e43-d263-e0b7-f090-71476889e112/P899563597_Anull_video_gr580_sdr_1078x1438-.mp4",
+      "audioTraits": [
+        "atmos",
+        "lossless",
+        "lossy-stereo",
+        "spatial"
+      ],
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/57/a6/2657a620-c596-e0e4-efa2-e814f3572d1c/mzaf_7420199377362704483.plus.aac.ep.m4a"
+    },
+    {
+      "id": "1694386830",
+      "title": "vampire",
+      "artist": "Olivia Rodrigo",
+      "album": "GUTS",
+      "duration": 220,
+      "artwork": {
+        "template": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9b/d8/9c/9bd89c9e-b44d-ad25-1516-b9b30f64fd2a/23UMGIM71510.rgb.jpg/{w}x{h}bb.jpg",
+        "width": 3703,
+        "height": 3703,
+        "colors": {
+          "background": "#100c37",
+          "primaryText": "#f0c0aa",
+          "secondaryText": "#daa086",
+          "tertiaryText": "#c39c93",
+          "quaternaryText": "#b18276",
+          "isDark": true
+        }
+      },
+      "video": "https://mvod.itunes.apple.com/itunes-assets/HLSMusic116/v4/72/b3/52/72b352b7-b4e4-1abb-a95a-7450e8ac7974/P620616446_Anull_video_gr570_sdr_1078x1438-.mp4",
+      "audioTraits": [
+        "atmos",
+        "lossless",
+        "lossy-stereo",
+        "spatial"
+      ],
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/b3/f1/02b3f1b4-49b2-3168-4d77-eee99a4b95e1/mzaf_11695013582248136895.plus.aac.ep.m4a"
+    },
+    {
+      "id": "1714502827",
+      "title": "Houdini",
+      "artist": "Dua Lipa",
+      "album": "Houdini - Single",
+      "duration": 186,
+      "artwork": {
+        "template": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/dd/af/ea/ddafeab5-797a-5b6f-7735-f96c537b45e0/5054197894091.jpg/{w}x{h}bb.jpg",
+        "width": 4000,
+        "height": 4000,
+        "colors": {
+          "background": "#bb8766",
+          "primaryText": "#081116",
+          "secondaryText": "#111216",
+          "tertiaryText": "#2c2826",
+          "quaternaryText": "#332a26",
+          "isDark": false
+        }
+      },
+      "video": "https://mvod.itunes.apple.com/itunes-assets/HLSVideo126/v4/27/f8/6f/27f86fb4-325a-e780-d725-325978d8f446/P643080221_Anull_video_gr580_sdr_1078x1438-.mp4",
+      "audioTraits": [
+        "atmos",
+        "lossless",
+        "lossy-stereo",
+        "spatial"
+      ],
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/da/b5/2cdab5c6-04a8-5231-c697-00101e876479/mzaf_7690133196033958279.plus.aac.ep.m4a"
+    },
+    {
+      "id": "1735414394",
+      "title": "Too Sweet",
+      "artist": "Hozier",
+      "album": "Unheard - EP",
+      "duration": 251,
+      "artwork": {
+        "template": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/80/95/98809581-4a0e-68a6-04de-b72492e35939/196871908191.jpg/{w}x{h}bb.jpg",
+        "width": 3000,
+        "height": 3000,
+        "colors": {
+          "background": "#0e0d0a",
+          "primaryText": "#f1f0ed",
+          "secondaryText": "#d6d4d1",
+          "tertiaryText": "#c3c2bf",
+          "quaternaryText": "#aeaca9",
+          "isDark": true
+        }
+      },
+      "video": "https://mvod.itunes.apple.com/itunes-assets/HLSVideo221/v4/f1/d3/57/f1d357f6-dd29-7b61-4d48-96cc653b0c90/P839407426_Anull_video_gr680_sdr_1078x1438-.mp4",
+      "audioTraits": [
+        "atmos",
+        "lossless",
+        "lossy-stereo",
+        "spatial"
+      ],
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/61/fc/a661fcaf-f8e5-03db-36f3-31f2e196b1a5/mzaf_917866682051281994.plus.aac.ep.m4a"
+    },
+    {
+      "id": "1657869393",
+      "title": "Kill Bill",
+      "artist": "SZA",
+      "album": "SOS",
+      "duration": 154,
+      "artwork": {
+        "template": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/bd/3b/a9/bd3ba9fb-9609-144f-bcfe-ead67b5f6ab3/196589564931.jpg/{w}x{h}bb.jpg",
+        "width": 3000,
+        "height": 3000,
+        "colors": {
+          "background": "#315d7e",
+          "primaryText": "#f4f6f8",
+          "secondaryText": "#eaeef2",
+          "tertiaryText": "#cdd8e0",
+          "quaternaryText": "#c5d1da",
+          "isDark": true
+        }
+      },
+      "video": "https://mvod.itunes.apple.com/itunes-assets/HLSMusic112/v4/c5/9d/9b/c59d9b48-f4d2-7263-f200-a42d3e1d7398/P524581047_Anull_video_gr580_sdr_1078x1438_-.mp4",
+      "audioTraits": [
+        "atmos",
+        "lossless",
+        "lossy-stereo",
+        "spatial"
+      ],
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/2b/ea/452bead6-c7f5-82d4-f5f7-ec876014b4cc/mzaf_15176871427479117407.plus.aac.ep.m4a"
+    },
+    {
+      "id": "1751728949",
+      "title": "ALL MY LOVE",
+      "artist": "Coldplay",
+      "album": "Moon Music",
+      "duration": 223,
+      "artwork": {
+        "template": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/3c/0f/af3c0fe2-1c4f-8499-67a8-14a8e41fdbf8/5021732410535.jpg/{w}x{h}bb.jpg",
+        "width": 4000,
+        "height": 4000,
+        "colors": {
+          "background": "#004069",
+          "primaryText": "#7ae5a2",
+          "secondaryText": "#9cdd99",
+          "tertiaryText": "#62c496",
+          "quaternaryText": "#7dbe8f",
+          "isDark": true
+        }
+      },
+      "video": "https://mvod.itunes.apple.com/itunes-assets/HLSVideo211/v4/c8/83/10/c88310f2-fb19-2132-8d10-d126d443ad66/P917087879_Anull_video_gr580_sdr_1078x1438-.mp4",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/6d/88/536d88ef-ad91-67ce-453b-cc09e6fd84b6/mzaf_4629949582411185863.plus.aac.ep.m4a"
+    },
+    {
+      "id": "1161539476",
+      "title": "Boulevard of Broken Dreams",
+      "artist": "Green Day",
+      "album": "American Idiot",
+      "duration": 261,
+      "artwork": {
+        "template": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0e/17/f0/0e17f011-aadf-d4d1-1c7e-b61ce39f968b/093624947301.jpg/{w}x{h}bb.jpg",
+        "width": 1425,
+        "height": 1425,
+        "colors": {
+          "background": "#000110",
+          "primaryText": "#e4e4e7",
+          "secondaryText": "#c8c9d2",
+          "tertiaryText": "#b6b6bc",
+          "quaternaryText": "#a0a1ab",
+          "isDark": true
+        }
+      },
+      "video": "https://mvod.itunes.apple.com/itunes-assets/HLSMusic122/v4/d1/1e/7f/d11e7fd2-1003-0b01-0fd0-53882998af4c/P515244616_Anull_video_gr680_sdr_1078x1438_-.mp4",
+      "audioTraits": [
+        "atmos",
+        "hi-res-lossless",
+        "lossless",
+        "lossy-stereo",
+        "spatial"
+      ],
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/9a/fb/469afb85-6a00-c96d-c235-949baa7ce758/mzaf_15364830093765410413.plus.aac.ep.m4a"
+    },
+    {
+      "id": "590423552",
+      "title": "Numb",
+      "artist": "LINKIN PARK",
+      "album": "Meteora (Deluxe Edition)",
+      "duration": 188,
+      "artwork": {
+        "template": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/13/44/05/134405bd-9e27-a678-8953-b5f724201f95/093624948988.jpg/{w}x{h}bb.jpg",
+        "width": 1425,
+        "height": 1425,
+        "colors": {
+          "background": "#171008",
+          "primaryText": "#d6c19f",
+          "secondaryText": "#ccb896",
+          "tertiaryText": "#af9d80",
+          "quaternaryText": "#a7967a",
+          "isDark": true
+        }
+      },
+      "video": "https://mvod.itunes.apple.com/itunes-assets/HLSVideo116/v4/be/cf/c9/becfc96c-1180-2f25-db14-f12598b44f9c/P628704269_Anull_video_gr580_sdr_1078x1438-.mp4",
+      "audioTraits": [
+        "hi-res-lossless",
+        "lossless",
+        "lossy-stereo"
+      ],
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/9d/28/1f9d2810-2ac3-efbd-ef02-623691ff9cd2/mzaf_12921896915752373131.plus.aac.ep.m4a"
+    },
+    {
+      "id": "913902137",
+      "title": "More Than a Feeling",
+      "artist": "Boston",
+      "album": "Boston",
+      "duration": 285,
+      "artwork": {
+        "template": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e3/08/9a/e3089ac9-a820-5ee9-64be-39500ad8a5e2/886444824972.jpg/{w}x{h}bb.jpg",
+        "width": 3715,
+        "height": 3715,
+        "colors": {
+          "background": "#12110e",
+          "primaryText": "#deac7a",
+          "secondaryText": "#d5a360",
+          "tertiaryText": "#b58d65",
+          "quaternaryText": "#ae8650",
+          "isDark": true
+        }
+      },
+      "video": "https://mvod.itunes.apple.com/itunes-assets/HLSMusic116/v4/20/7d/ac/207dac73-9c13-d78b-e1c6-57f3a5b8e188/P359494371_Anull_video_gr680_sdr_1078x1438-.mp4",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/d4/d6/ecd4d62c-c9b7-ceca-1e17-91a053231b2d/mzaf_15009124125021956343.plus.aac.ep.m4a"
+    }
+  ]
+}
