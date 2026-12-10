@@ -1,0 +1,27 @@
+import type { TAudioRoute } from "../interface";
+
+const MEDIA_CONTROLS_MODULE_NAME: string = "MediaControls";
+const MEDIA_CONTROLS_AIR_PLAY_VIEW: string = "AirPlayButtonView";
+const MEDIA_CONTROLS_SYSTEM_VOLUME_VIEW: string = "SystemVolumeView";
+const MEDIA_CONTROLS_MORPH_GLYPH_VIEW: string = "MorphGlyphView";
+const MEDIA_CONTROLS_PLAY_PAUSE_VIEW: string = "PlayPauseGlyphView";
+const MEDIA_CONTROLS_NUMERIC_TEXT_VIEW: string = "NumericTextView";
+const MEDIA_CONTROLS_VECTOR_GLYPH_VIEW: string = "VectorGlyphView";
+const MEDIA_CONTROLS_FALLBACK_VOLUME: number = 1;
+const MEDIA_CONTROLS_FALLBACK_ROUTE: TAudioRoute = {
+  device: "iPhone",
+  name: "iPhone",
+  kind: "device",
+};
+
+export {
+  MEDIA_CONTROLS_AIR_PLAY_VIEW,
+  MEDIA_CONTROLS_FALLBACK_ROUTE,
+  MEDIA_CONTROLS_FALLBACK_VOLUME,
+  MEDIA_CONTROLS_MODULE_NAME,
+  MEDIA_CONTROLS_MORPH_GLYPH_VIEW,
+  MEDIA_CONTROLS_NUMERIC_TEXT_VIEW,
+  MEDIA_CONTROLS_PLAY_PAUSE_VIEW,
+  MEDIA_CONTROLS_SYSTEM_VOLUME_VIEW,
+  MEDIA_CONTROLS_VECTOR_GLYPH_VIEW,
+};
