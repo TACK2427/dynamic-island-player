@@ -1,0 +1,5 @@
+const VOLUME_BAR_FOLLOW_MS: number = 160;
+const VOLUME_BAR_LABEL: string = "Volume";
+const VOLUME_BAR_ICON_SIZE: number = 12;
+
+export { VOLUME_BAR_FOLLOW_MS, VOLUME_BAR_ICON_SIZE, VOLUME_BAR_LABEL };
